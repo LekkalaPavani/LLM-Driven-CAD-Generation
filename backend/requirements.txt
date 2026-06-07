@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+cadquery
+openai
+python-dotenv
+pydantic
+python-multipart
+requests
+numpy
+typing-extensions

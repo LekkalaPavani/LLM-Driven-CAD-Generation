@@ -1,0 +1,22 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Environment
+.env
+
+# Node
+node_modules/
+
+# Build
+dist/
+.vite/
+
+# Generated files
+outputs/
+generated_scripts/
+
+# OS files
+.DS_Store
+Thumbs.db
